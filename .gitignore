@@ -1,0 +1,12 @@
+
+data/
+
+src/rf_model.pkl
+src/xgb_model.pkl
+src/calibrated_xgb.pkl
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
